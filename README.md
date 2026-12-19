@@ -27,3 +27,12 @@ Mở website HTTPS bằng Safari → Chia sẻ → Thêm vào Màn hình chính 
 
 ## Lưu ý dữ liệu
 Bản này dùng cùng khóa lưu trữ `toyo-overtime-v3` để giữ dữ liệu đã nhập ở v3 trên cùng thiết bị/trình duyệt. Tuy nhiên, trước khi cập nhật, hãy dùng Sao lưu dữ liệu trong ứng dụng. Dữ liệu không tự đồng bộ giữa các thiết bị.
+
+
+## Phiên bản 5 - màu ngày theo lịch công ty
+- Chủ nhật: chữ đỏ.
+- Ngày nghỉ theo lịch có nền xanh trong ảnh: chữ xanh dương.
+- Ngày lễ quốc gia: ô nền đỏ, chữ trắng.
+- Ngày nghỉ phép cố định: viền tròn quanh số ngày.
+- Giữ nguyên khóa dữ liệu `toyo-overtime-v3` để tiếp tục đọc dữ liệu v4.
+- Sau khi thay tệp trên GitHub Pages, mở lại website với `?refresh=5` và tải lại để nhận phiên bản mới.
