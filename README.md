@@ -1,24 +1,29 @@
-# Theo dõi tăng ca Toyo Denso 2027–2028
+# Theo dõi tăng ca Toyo Denso 2026–2028 (v4)
 
-## Cách tính lương được cài đặt
-- Lương cơ bản mặc định: 8.013.000 VNĐ.
-- Đơn giá giờ = Lương cơ bản / (Số ngày công trong kỳ × 8).
-- Tiền tăng ca = Đơn giá giờ × (Giờ tăng ca ngày thường × 1,5 + Giờ làm thêm ngày nghỉ × 2).
-- Tổng lương ước tính = Lương cơ bản + Tiền tăng ca.
+Ứng dụng theo dõi giờ tăng ca trên lịch công ty từ tháng 11/2026 đến hết kỳ công tháng 03/2028. Để ghi đủ kỳ công đầu tiên (26/10–25/11/2026), lịch cho phép mở tháng 10/2026 và nhập từ ngày 26/10.
 
-## Chu kỳ công
-Ngày 26 tháng trước đến ngày 25 tháng hiện tại. Ví dụ kỳ tháng 05/2027 là 26/04/2027–25/05/2027.
+## Tính năng
+- Chạm vào ngày trên lịch để nhập giờ tăng ca thường (x1,5), làm thêm ngày nghỉ (x2) và ghi chú.
+- Chu kỳ công từ ngày 26 tháng trước đến ngày 25 tháng đang xem.
+- Gợi ý ngày công theo lịch công ty, có thể sửa thủ công từng kỳ.
+- Lưu lương cơ bản riêng theo từng kỳ công; mức khởi điểm 8.013.000 VNĐ.
+- Tính tiền tăng ca ước tính, tổng kết kỳ và xuất CSV.
+- Sao lưu/khôi phục JSON; lưu dữ liệu cục bộ trên thiết bị.
 
-## Lương và ngày công thay đổi
-Mỗi kỳ công lưu riêng mức lương cơ bản và số ngày công. Mức lương kỳ mới tự kế thừa kỳ đã thiết lập gần nhất, sau đó người dùng có thể sửa. Khi có thay đổi lương, chọn kỳ áp dụng rồi nhập mức lương mới và lưu; dữ liệu các kỳ trước không bị thay đổi.
+## Ngày làm việc theo lịch công ty đã nhập
+- 10/2026: 24; 11/2026: 22; 12/2026: 24; 01/2027: 22; 02/2027: 15; 03/2027: 24.
+- 04/2027: 21; 05/2027: 21; 06/2027: 22; 07/2027: 23; 08/2027: 23; 09/2027: 21; 10/2027: 23; 11/2027: 21; 12/2027: 23; 01/2028: 17; 02/2028: 21; 03/2028: 23.
 
-## Số ngày công tự động
-Ứng dụng đọc tổng số ngày đi làm (出勤) được in ở phần đầu mỗi tháng trên lịch công ty: Apr 2027=21, May=21, Jun=22, Jul=23, Aug=23, Sep=21, Oct=23, Nov=21, Dec=23, Jan 2028=17, Feb=21, Mar=23. Đối với kỳ công 26–25 cắt qua hai tháng, số ngày công được ước tính theo tỷ lệ số ngày của từng tháng; đây là số gợi ý, cần chỉnh theo số ngày công thực tế nếu lịch hoặc chấm công thay đổi.
+Các ngày công theo tháng được phân bổ theo tỷ lệ ngày lịch vào kỳ 26–25 để tạo số gợi ý. Do lịch kỳ công cắt qua hai tháng và có thể có điều chỉnh thực tế, hãy kiểm tra và sửa số ngày công ở phần Thiết lập kỳ công.
 
-## Cài lên iPhone
-1. Giải nén ZIP, tải 4 tệp `index.html`, `manifest.webmanifest`, `sw.js`, `icon.svg` lên repository GitHub.
-2. GitHub → Settings → Pages → Deploy from a branch → chọn `main` và `/(root)`.
-3. Mở địa chỉ HTTPS GitHub Pages bằng Safari trên iPhone.
-4. Chọn Chia sẻ → Thêm vào Màn hình chính.
+## Cập nhật repository GitHub đang có
+1. Giải nén ZIP.
+2. Trong repository GitHub, tải lên và thay thế các tệp `index.html`, `manifest.webmanifest`, `sw.js`, `icon.svg` ở thư mục gốc.
+3. Commit changes.
+4. Mở lại website GitHub Pages. Nếu iPhone vẫn hiện bản cũ, đóng hẳn web app rồi mở lại; service worker dùng cache phiên bản mới.
 
-Dữ liệu lưu cục bộ trên iPhone. Hãy dùng Sao lưu dữ liệu định kỳ. Tiền lương hiển thị là ước tính theo công thức người dùng cung cấp, không thay thế phiếu lương chính thức.
+## Cài trên iPhone
+Mở website HTTPS bằng Safari → Chia sẻ → Thêm vào Màn hình chính → bật Mở dưới dạng ứng dụng web (nếu có) → Thêm.
+
+## Lưu ý dữ liệu
+Bản này dùng cùng khóa lưu trữ `toyo-overtime-v3` để giữ dữ liệu đã nhập ở v3 trên cùng thiết bị/trình duyệt. Tuy nhiên, trước khi cập nhật, hãy dùng Sao lưu dữ liệu trong ứng dụng. Dữ liệu không tự đồng bộ giữa các thiết bị.
