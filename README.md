@@ -1,16 +1,15 @@
-# Tăng ca Toyo Denso v9
+# Tăng ca Toyo Denso v10
 
-## Cập nhật v9
-- Thay menu chọn ca dạng danh sách bằng 3 ô tích nhỏ: Ca 0, Ca 1, Ca 2.
-- Mỗi ngày chỉ chọn được một ca; có thể bỏ tích để xóa lựa chọn.
-- Dữ liệu ca cũ (0/1/2) vẫn được đọc và hiển thị tương ứng.
-- Giữ nguyên khóa Local Storage để tiếp tục dữ liệu đã nhập ở v8.
-
-## Cập nhật GitHub Pages bằng iPhone
+## Cập nhật trên GitHub Pages bằng iPhone
 1. Giải nén ZIP.
 2. Trong repository `appovertime`, tải lên và thay thế `index.html` và `sw.js` ở thư mục gốc.
 3. Commit changes.
-4. Mở `https://nqhyu27.github.io/appovertime/?v=9` bằng Safari.
-5. Nếu vẫn thấy giao diện cũ, đóng ứng dụng web, mở lại Safari và tải lại trang.
+4. Mở lại ứng dụng đã thêm vào Màn hình chính khi có mạng. Ứng dụng sẽ kiểm tra service worker mới và tải lại khi phiên bản mới được kích hoạt.
 
-Không xóa dữ liệu website/Safari khi cập nhật.
+## Lưu dữ liệu
+- Giữ nguyên khóa lưu trữ `toyo-overtime-v3` để đọc dữ liệu từ các bản trước.
+- Lưu lại kỳ công/tháng đang xem và ngày đang chọn.
+- Tạo thêm bản sao cục bộ `toyo-overtime-safety-v1` trên cùng thiết bị.
+- Không xóa dữ liệu website hoặc gỡ ứng dụng web khỏi Màn hình chính nếu chưa xuất file sao lưu JSON.
+
+Lưu ý: dữ liệu vẫn được lưu cục bộ trên thiết bị, không tự đồng bộ giữa các thiết bị. Hãy dùng chức năng sao lưu JSON định kỳ để có bản dự phòng ngoài thiết bị.
